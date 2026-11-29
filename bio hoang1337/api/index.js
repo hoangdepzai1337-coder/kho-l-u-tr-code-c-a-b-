@@ -7,10 +7,10 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, '../public')));
 
 const {
-  DISCORD_CLIENT_ID = '',
-  DISCORD_CLIENT_SECRET = '',
+  DISCORD_CLIENT_ID = '1576589365386158311',
+  DISCORD_CLIENT_SECRET = 'sCVfjTGvmoGRRmiAASQg3etnQyhFUCSJ',
   DISCORD_REDIRECT_URI = 'http://localhost:3000/auth/callback',
-  ALLOWED_DISCORD_ID = '',
+  ALLOWED_DISCORD_ID = '1345604281687867472',
   ADMIN_PASSCODE = '100712',
   SESSION_SECRET = 'hoang137-change-this-secret-key-in-vercel-env'
 } = process.env;
